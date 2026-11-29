@@ -5,6 +5,10 @@
 ## Overview
 We used Python, pandas, NumPy, and Altair to analyze airline financial and operational data, identify drivers of declining profitability, and develop data-driven recommendations for improving operational efficiency and an estimated increase in annual profit of $23.7M.
 
+## Presentation
+
+https://github.com/noahhynds/firstbyte-2026-datathon/blob/main/Cranky%20Coders.pdf
+
 ## Tools & Skills
 
 - **Python, pandas & NumPy:** Data cleaning, manipulation, and financial analysis
